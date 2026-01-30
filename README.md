@@ -12,6 +12,7 @@ data_storer用于存储数据
 ### recurrent
 放了一些研报的复现
 
-#### strategies
+### strategies
 存放策略
 其中，single_factor包含了因子的构造与分析，factors是因子的构造
+
