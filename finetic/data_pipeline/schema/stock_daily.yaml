@@ -1,0 +1,41 @@
+schema_name: "stock_daily_data"
+version: 1.0
+fields:
+  ts_code: 
+    rename: "symbol"
+    type: "string"
+    description: "股票代码"
+  trade_date:
+    rename: "date"
+    type: "string"
+    description: "交易日期"
+  open:
+    type: "float32"
+    description: "开盘价"
+  high:
+    type: "float32"
+    description: "最高价"
+  low:
+    type: "float32"
+    description: "最低价"
+  close:
+    type: "float32"
+    description: "收盘价"
+  pre_close:
+    type: "float32"
+    description: "昨收价"
+  change:
+    type: "float32"
+    description: "涨跌额"
+  pct_chg:
+    type: "float32"
+    description: "涨跌幅（%）"
+  vol:
+    type: "float32"
+    description: "成交量（手）"
+  amount:
+    type: "float32"
+    description: "成交额（千元）"
+  adj_factor:
+    type: "float32"
+    description: "复权因子"

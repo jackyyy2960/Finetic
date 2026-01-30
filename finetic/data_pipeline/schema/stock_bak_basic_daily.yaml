@@ -1,0 +1,29 @@
+schema_name: "stock_bak_basic_data"
+version: 1.0
+fields:
+  ts_code: 
+    rename: "symbol"
+    type: "string"
+    description: "股票代码"
+  name:
+    type: "string"
+    description: "股票名称"
+  trade_date:
+    rename: "date"
+    type: "string"
+    description: "交易日期"
+  industry:
+    type: "string"
+    description: "行业"
+  pe:
+    type: "float32"
+    description: "动态市盈率"
+  float_share:
+    type: "float32"
+    description: "流通股（亿）"
+  total_share:
+    type: "float32"
+    description: "总股本（亿）"
+  turn_over:
+    type: "float32"
+    description: "换手率"

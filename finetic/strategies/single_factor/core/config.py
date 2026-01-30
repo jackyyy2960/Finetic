@@ -1,0 +1,1 @@
+FACTOR_STORAGE_PATH = "/Volumes/kinston/finetic/data/factors.db"
